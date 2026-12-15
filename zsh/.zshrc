@@ -17,6 +17,8 @@ SAVEHIST=$HISTSIZE
 typeset -U PATH path
 path=(
   "$HOME/.local/bin"
+  "$HOME/.cargo/bin"
+  "$HOME/.laravel/bin"
   "$HOMEBREW_PREFIX/opt/postgresql@16/bin"
   "$HOMEBREW_PREFIX/sbin"
   "$HOMEBREW_PREFIX/opt/libpq/bin"
