@@ -17,16 +17,26 @@ fix () {
   claude "Do $* then /opening-pull-requests fast" -w
 }
 
+# Rebase a branch onto the latest version of the remote's default branch, then push it.
+# Anything after the branch is added to the prompt.
 # Example: rebase archlet/award-webhook
+# Example: rebase archlet/award-webhook "and run bin/approve-specs once done"
 rebase () {
-  local branch=$1
+  local branch=$1 base
 
   if [[ -z "$branch" ]]; then
-    echo 'usage: rebase <branch>' >&2
+    echo 'usage: rebase <branch> [extra instructions]' >&2
     return 1
   fi
+  shift
 
-  claude "Rebase $branch onto origin/develop, then push it" -w
+  # Ask the remote rather than git_main_branch, which guesses from branch names
+  # and picks master over develop when a repo has both.
+  git fetch origin &&
+    git remote set-head origin --auto > /dev/null &&
+    base=$(git symbolic-ref --short refs/remotes/origin/HEAD) || return
+
+  claude "Rebase $branch onto $base, then push it${*:+, $*}" -w
 }
 
 # Example: yarn_run dev
