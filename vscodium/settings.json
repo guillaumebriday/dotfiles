@@ -3,7 +3,7 @@
     "security.workspace.trust.untrustedFiles": "open",
     "workbench.sideBar.location": "right",
 
-    // Police calée sur les captures RubyMine (texte ~7 % plus grand, lignes plus espacées)
+    // Matched to RubyMine screenshots, whose text is ~7% larger with wider line spacing
     "editor.fontFamily": "'JetBrainsMono Nerd Font', 'JetBrains Mono', Menlo, monospace",
     "editor.fontSize": 16,
     "editor.lineHeight": 1.7,
@@ -11,10 +11,10 @@
     "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font'",
     "terminal.integrated.fontSize": 16,
 
-    // Pas d'italique (RubyMine n'en met pas sur les commentaires et paramètres)
+    // No italics, RubyMine does not use them for comments and parameters
     "oneDarkPro.italic": false,
 
-    // Comportement de l'éditeur RubyMine
+    // Editor behaviour as in RubyMine
     "editor.minimap.enabled": false,
     "editor.renderWhitespace": "boundary",
     "editor.bracketPairColorization.enabled": true,
@@ -30,13 +30,13 @@
     "[markdown]": { "editor.wordWrap": "on" },
     "[plaintext]": { "editor.wordWrap": "on" },
 
-    // Onglets et explorateur
+    // Tabs and explorer
     "workbench.editor.enablePreview": false,
     "explorer.autoReveal": true,
     "explorer.confirmDragAndDrop": false,
     "workbench.iconTheme": "material-icon-theme",
 
-    // Pas de Git visuel : tout passe par le terminal ou GitHub
+    // No visual Git, it all goes through the terminal or GitHub
     "git.enabled": false,
     "scm.diffDecorations": "none",
     "git.decorations.enabled": false,
