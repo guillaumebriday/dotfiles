@@ -1,0 +1,47 @@
+{
+    "workbench.colorTheme": "One Dark Pro",
+    "security.workspace.trust.untrustedFiles": "open",
+    "workbench.sideBar.location": "right",
+
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', 'JetBrains Mono', Menlo, monospace",
+    "editor.fontSize": 16,
+    "editor.lineHeight": 1.7,
+    "editor.fontLigatures": true,
+    "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font'",
+    "terminal.integrated.fontSize": 16,
+
+    "oneDarkPro.italic": false,
+
+    "editor.minimap.enabled": false,
+    "editor.renderWhitespace": "boundary",
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "editor.formatOnPaste": true,
+    "editor.linkedEditing": true,
+    "editor.stickyScroll.enabled": true,
+    "breadcrumbs.enabled": true,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.autoSave": "onFocusChange",
+    "[markdown]": { "editor.wordWrap": "on" },
+    "[plaintext]": { "editor.wordWrap": "on" },
+
+    "workbench.editor.enablePreview": false,
+    "explorer.autoReveal": true,
+    "explorer.confirmDragAndDrop": false,
+    "workbench.iconTheme": "material-icon-theme",
+
+    "git.enabled": false,
+    "scm.diffDecorations": "none",
+    "git.decorations.enabled": false,
+
+    "[ruby]": {
+        "editor.defaultFormatter": "Shopify.ruby-lsp",
+        "editor.tabSize": 2
+    },
+    "files.associations": {
+        "*.html.erb": "erb",
+        "*.jbuilder": "ruby"
+    }
+}

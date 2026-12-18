@@ -5,7 +5,7 @@ REPO=https://github.com/guillaumebriday/dotfiles.git
 LOCK=~/.dotfiles-install.lock
 
 # Order matters: brew brings the tools the later steps rely on.
-STEPS=(brew apps zsh macos git vim ssh ruby hosts iterm)
+STEPS=(brew apps zsh macos git vim ssh ruby hosts iterm vscodium)
 
 describe_step () {
   case "$1" in
@@ -19,6 +19,7 @@ describe_step () {
     ruby)  echo ".gemrc and .irbrc" ;;
     hosts) echo "the update-hosts helper" ;;
     iterm) echo "iTerm2 preferences, close iTerm2 first" ;;
+    vscodium) echo "VSCodium settings, keybindings and extensions" ;;
   esac
 }
 
@@ -182,6 +183,7 @@ run_step () {
 
       ~/dotfiles/iTerm2/iterm.sh
       ;;
+    vscodium) ~/dotfiles/vscodium/vscodium.sh ;;
     *)
       echo "Unknown step: $1" >&2
       return 1

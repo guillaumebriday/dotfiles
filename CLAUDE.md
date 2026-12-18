@@ -7,14 +7,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Personal macOS dotfiles. There is no build and there are no tests. The only check is ShellCheck, which CI (`.github/workflows/lint.yml`) runs on every push:
 
 ```bash
-shellcheck --shell=bash install.sh lib/pick.sh brew/*.sh zsh/zsh.sh macOS/macos.sh git/git.sh vim/vim.sh ssh/ssh.sh ruby/ruby.sh hosts/hosts.sh hosts/update-hosts iTerm2/iterm.sh
+shellcheck --shell=bash install.sh lib/pick.sh brew/*.sh zsh/zsh.sh macOS/macos.sh git/git.sh vim/vim.sh ssh/ssh.sh ruby/ruby.sh hosts/hosts.sh hosts/update-hosts iTerm2/iterm.sh vscodium/vscodium.sh
 ```
 
 `.shellcheckrc` keeps SC2088 (tilde in quotes) enabled on purpose. Where a tool expands the tilde itself, suppress it inline with a comment saying why, as `iTerm2/iterm.sh` does.
 
 ## How installation fits together
 
-- `install.sh` is the single entry point. `STEPS=(brew apps zsh macos git vim ssh ruby hosts iterm)` sets the order, and the order matters because `brew` provides tools the later steps use. Each step maps to one `<dir>/<dir>.sh` script in `run_step`. A new step needs an entry in `STEPS`, `describe_step` and `run_step`, plus a README section.
+- `install.sh` is the single entry point. `STEPS=(brew apps zsh macos git vim ssh ruby hosts iterm vscodium)` sets the order, and the order matters because `brew` provides tools the later steps use. Each step maps to one `<dir>/<dir>.sh` script in `run_step`. A new step needs an entry in `STEPS`, `describe_step` and `run_step`, plus a README section.
 - When it is piped from curl (`BASH_SOURCE` unset), `bootstrap` clones or fast-forwards `~/dotfiles`, then `exec`s the checked-out copy with `/dev/tty` as stdin.
 - `-i` sources `lib/pick.sh`, a hand-written TUI checklist. It must stay **plain bash 3.2**: it runs on a new Mac before Homebrew exists, so it can't rely on fzf, gum or a newer bash. It draws to and reads from `/dev/tty`, not stdin.
 - Package trimming never edits tracked Brewfiles. `choose_packages` writes a trimmed copy to a temp dir and exports `BREWFILE_CORE` (for `brew/brew.sh`, reading `brew/Brewfile.core`, which holds CLI tools) or `BREWFILE` (for `brew/apps.sh`, reading `brew/Brewfile`, which holds GUI apps and casks). `brew/lib.sh` `trust_taps` trusts the taps a Brewfile declares, which Homebrew 6 requires.

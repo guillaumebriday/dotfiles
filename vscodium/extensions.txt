@@ -1,0 +1,12 @@
+aliariff.vscode-erb-beautify
+astro-build.astro-vscode
+editorconfig.editorconfig
+esbenp.prettier-vscode
+mechatroner.rainbow-csv
+mikestead.dotenv
+pkief.material-icon-theme
+redhat.vscode-yaml
+shopify.ruby-lsp
+tamasfe.even-better-toml
+vue.volar
+zhuangtongfa.material-theme
