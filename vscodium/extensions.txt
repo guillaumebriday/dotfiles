@@ -2,11 +2,9 @@ aliariff.vscode-erb-beautify
 astro-build.astro-vscode
 editorconfig.editorconfig
 esbenp.prettier-vscode
-humao.rest-client
 mechatroner.rainbow-csv
 mikestead.dotenv
 ms-azuretools.vscode-containers
-ms-azuretools.vscode-docker
 pkief.material-icon-theme
 redhat.vscode-yaml
 shopify.ruby-lsp
