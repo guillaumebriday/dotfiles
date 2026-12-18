@@ -21,6 +21,9 @@ These are my dotfiles for my system customizations and to setup my development e
   + Robbyrussell theme
   + Aliases
 + Arthur iTerm2 colors theme
++ VSCodium
+  + Settings and keybindings, close to RubyMine
+  + Extensions
 
 ## How to use it?
 
@@ -181,6 +184,21 @@ Close iTerm2 before running this command:
 
 ```bash
 iTerm2/iterm.sh
+```
+
+### VSCodium
+
+Symlinks `settings.json` and `keybindings.json` into VSCodium's user folder,
+then installs the extensions listed in `vscodium/extensions.txt`:
+
+```bash
+vscodium/vscodium.sh
+```
+
+After adding an extension in the editor, refresh the list:
+
+```bash
+codium --list-extensions > ~/dotfiles/vscodium/extensions.txt
 ```
 
 ### Install all applications

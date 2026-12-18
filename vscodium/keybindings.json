@@ -1,0 +1,29 @@
+// Raccourcis repris du keymap RubyMine "macOS copy"
+[
+  // Search Everywhere / Goto Action : ctrl+cmd+A
+  { "key": "ctrl+cmd+a", "command": "workbench.action.showCommands" },
+  // File Structure : cmd+R
+  { "key": "cmd+r", "command": "workbench.action.gotoSymbol" },
+  // Dupliquer la ligne : cmd+shift+D
+  { "key": "shift+cmd+d", "command": "editor.action.copyLinesDownAction", "when": "editorTextFocus && !editorReadonly" },
+  // Déplacer la ligne : ctrl+cmd+haut/bas
+  { "key": "ctrl+cmd+up", "command": "editor.action.moveLinesUpAction", "when": "editorTextFocus && !editorReadonly" },
+  { "key": "ctrl+cmd+down", "command": "editor.action.moveLinesDownAction", "when": "editorTextFocus && !editorReadonly" },
+  // Commenter : cmd+shift+. et cmd+shift+:
+  { "key": "shift+cmd+.", "command": "editor.action.commentLine", "when": "editorTextFocus && !editorReadonly" },
+  { "key": "shift+cmd+;", "command": "editor.action.commentLine", "when": "editorTextFocus && !editorReadonly" },
+  // Renommer : cmd+Entrée et shift+F6
+  { "key": "cmd+enter", "command": "editor.action.rename", "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly" },
+  { "key": "shift+f6", "command": "editor.action.rename", "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly" },
+  // Nouveau fichier : cmd+shift+N
+  { "key": "shift+cmd+n", "command": "explorer.newFile" },
+  // Taille de police : cmd+shift+= / cmd+-
+  { "key": "shift+cmd+=", "command": "editor.action.fontZoomIn" },
+  { "key": "cmd+-", "command": "editor.action.fontZoomOut" },
+  // Plier / déplier : cmd+- / cmd++ (pavé numérique)
+  { "key": "cmd+numpad_subtract", "command": "editor.fold", "when": "editorTextFocus" },
+  { "key": "cmd+numpad_add", "command": "editor.unfold", "when": "editorTextFocus" },
+  { "key": "shift+cmd+numpad_add", "command": "editor.unfoldAll", "when": "editorTextFocus" },
+  // Jump to source : F4
+  { "key": "f4", "command": "editor.action.revealDefinition", "when": "editorTextFocus" }
+]
