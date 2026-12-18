@@ -4,7 +4,6 @@ editorconfig.editorconfig
 esbenp.prettier-vscode
 mechatroner.rainbow-csv
 mikestead.dotenv
-ms-azuretools.vscode-containers
 pkief.material-icon-theme
 redhat.vscode-yaml
 shopify.ruby-lsp
